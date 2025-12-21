@@ -1,12 +1,32 @@
-### Troubleshooting
+### Troubleshooting / Guides / Known Issues
 
-* **[Black Screen / Not Rendering](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting#TBA)**
+* **[General Info](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#general-info--guides)**
+  * [Using RTX Remix](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#using-rtx-remix)
+  * [Windowed / Fullscreen](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#windowed--fullscreen)
+  * [Game Graphic Settings](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#game-graphic-settings)
+  * [Adjusting Pathtracing Quality / Performance Tweaks](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#adjusting-pathtracing-qualityperformance)
+
+<br>
+
+* **[Troubleshooting](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#troubleshooting)**
+  * [Stuttering](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#stuttering)
+  * [Broken Normals - Blocky Shadows / Broken Reflections](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#broken-normals---blocky-shadows--broken-reflections)
+  * [Wrong Resolution / Hud Scaling incorrect](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#wrong-resolution--hud-scaling-incorrect)
+  * [Black Screen / Not Rendering](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#black-screen--not-rendering)
+  * [DirectX Startup Error](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#directx-startup-error)
+  * [D3D Errors - Failed to create texture or similar](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#d3d-errors---failed-to-create-texture-or-similar)
+  * [Visual C++ Runtime Error](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#visual-c-runtime-error)
+
+<br>
+
+* **[Known Issues](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides/_edit#known-issues)**
+  * [Artifacts on Tires](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides/_edit#artifacts-on-tires)
+  * [Vehicle Glass](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides/_edit#vehicle-glass)
 
 <br>
 
 -----
 
-<br>
 
 
 ### Tweakable Settings
@@ -26,25 +46,17 @@ A few settings are only accessible via this file, as they are needed on game ini
 
 -----
 
-<br>
-
 ### Map Settings
 * **[Map Markers](https://github.com/xoxor4d/gta4-rtx/wiki/Map-Settings#map-marker-spawning)**
-
 * **[Ignore Game Lights](https://github.com/xoxor4d/gta4-rtx/wiki/Map-Settings#ignore-game-lights)**
-
 * **[Allow Game Lights](https://github.com/xoxor4d/gta4-rtx/wiki/Map-Settings#allow-game-lights)**
-
 * **[Light Overrides](https://github.com/xoxor4d/gta4-rtx/wiki/Map-Settings#light-overrides)**
-
 * **[Anti Culling Tweaks](https://github.com/xoxor4d/gta4-rtx/wiki/Map-Settings#anti-culling-tweaks)**
 
 
 <br>
 
 -----
-
-<br>
 
 ### Remix Runtime Changes and differences in Usage
 Current branch: https://github.com/xoxor4d/dxvk-remix/tree/game/gta4_rebase6
