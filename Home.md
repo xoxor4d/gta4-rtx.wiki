@@ -1,5 +1,32 @@
+### Troubleshooting
+
+* **[Black Screen / Not Rendering](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting#TBA)**
+
+<br>
+
+-----
+
+<br>
+
+
 ### Tweakable Settings
-- tba
+The Compatibility Mod has a lot of tweakable settings. Most can accessed directly via the F4 in-game menu.  
+Make sure to use the Save button to make your changes persistent, if you want that. 
+
+Settings are stored in `rtx_comp/comp_settings.toml`. This file is automatically created after the start of the game - if it does not exist.  
+A few settings are only accessible via this file, as they are needed on game initialization (eg. `manual_game_resolution_enabled`)
+
+<br>
+
+> [!NOTE]
+> Settings will be reset when you install/use a new version of the CompMod for the first time.
+
+
+<br>
+
+-----
+
+<br>
 
 ### Map Settings
 * **[Map Markers](https://github.com/xoxor4d/gta4-rtx/wiki/Map-Settings#map-marker-spawning)**
@@ -13,6 +40,49 @@
 * **[Anti Culling Tweaks](https://github.com/xoxor4d/gta4-rtx/wiki/Map-Settings#anti-culling-tweaks)**
 
 
+<br>
+
+-----
+
+<br>
+
 ### Remix Runtime Changes and differences in Usage
-- tba .. describe categories etc
+Current branch: https://github.com/xoxor4d/dxvk-remix/tree/game/gta4_rebase6
+
+Some fixes and features currently require remix runtime changes.
+- The streaming system of the game is reusing existing "texture slots" but remix expects a texture to always stay the same after creation. Thus, the wrong textures can start to appear on the wrong objects and assigning textures to categories becomes useless (eg. a UI texture can become a world surface  texture). This was fixed by constantly recalculating the texture hashes.
+
+- Ability to make per drawcall changes by using unused Renderstates to send additional information to remix, which the runtime side then handles.  
+  Such as: setting of texture category, hash forcing, setting emissive scale, setting roughness scale etc.
+
+- A texture category to disable backface culling per texture to fix black spots on certain objects
+
+- Option to capture lights created by the Remix Api so that they appear in the toolkit
+
+- Support for UV animations (billboards)
+
+- Global, dynamic wetness with puddles and rain splashes / rain droplets
+
+- Usage of world positions as UVs instead of surface UVs to allow normalmaps on water surfaces (water has 0 0 UVs because the game normally uses world positions) 
+
+
+<br>
+
+**Texture Categories:**
+- IgnoreLights:  
+  some emissive surfaces get automatically tagged as WorldUI by the CompMod.  
+  If you want to use a proper emissive mask but still let the game scale the emissive strength, assign an emissive mask and assign the IgnoreLights category.
+
+- Terrain:  
+  Disable vertex color but keeps alpha for blending
+
+- Beam:  
+  Allow vertex color and alpha
+
+- WorldSpaceUiBackground:  
+  No longer offsets surface along a fixed axis. Now offsets "along the surface normal" (using AABB dims check)
+
+- Disable Backface Culling (NEW):  
+  Disables remix' triangle backface culling which can lead to black spots on certain objects
+
 
