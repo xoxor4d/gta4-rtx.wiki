@@ -19,9 +19,9 @@
 
 <br>
 
-* **[Known Issues](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides/_edit#known-issues)**
-  * [Artifacts on Tires](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides/_edit#artifacts-on-tires)
-  * [Vehicle Glass](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides/_edit#vehicle-glass)
+* **[Known Issues](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#known-issues)**
+  * [Artifacts on Tires](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#artifacts-on-tires)
+  * [Vehicle Glass](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#vehicle-glass)
 
 <br>
 
