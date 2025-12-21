@@ -18,6 +18,22 @@ Written Documentation: https://docs.omniverse.nvidia.com/kit/docs/rtx_remix/late
 
 <br>
 
+## Windowed / Fullscreen
+
+Fullscreen:  
+- Open the `commandline.txt` in the main game folder and remove `-windowed`
+- _[opt.]_ FusionFix: edit `GTAIV.EFLC.FusionFix.cfg` and set `Windowed = 0` + `BorderlessWindowed = 0`
+
+Windowed Borderless (FusionFix only):  
+- Open the `commandline.txt` in the main game folder and add `-windowed`
+- FusionFix: edit `GTAIV.EFLC.FusionFix.cfg` and set `Windowed = 1` + `BorderlessWindowed = 1`
+
+Windowed:
+- Open the `commandline.txt` in the main game folder and add `-windowed`
+- _[opt.]_ FusionFix: edit `GTAIV.EFLC.FusionFix.cfg` and set `Windowed = 1` + `BorderlessWindowed = 0`
+
+<br>
+<br>
 
 ## Game Graphic Settings
 
@@ -130,24 +146,6 @@ Remove any custom launch parameters from GTAIV (check launch arguments in steam)
 2) Open `comp_settings.toml` (or `game_settings.toml` on older versions)
 3) Find `manual_game_resolution_enabled = false` and change it to `true`
 4) Find `manual_game_resolution = [ 1920.00, 1080.00 ]` and change it to your desired resolution
-
-<br>
-
-----------------
-
-### Windowed / Fullscreen
-
-Fullscreen:  
-- Open the `commandline.txt` in the main game folder and remove `-windowed`
-- _[opt.]_ FusionFix: edit `GTAIV.EFLC.FusionFix.cfg` and set `Windowed = 0` + `BorderlessWindowed = 0`
-
-Windowed Borderless (FusionFix only):  
-- Open the `commandline.txt` in the main game folder and add `-windowed`
-- FusionFix: edit `GTAIV.EFLC.FusionFix.cfg` and set `Windowed = 1` + `BorderlessWindowed = 1`
-
-Windowed:
-- Open the `commandline.txt` in the main game folder and add `-windowed`
-- _[opt.]_ FusionFix: edit `GTAIV.EFLC.FusionFix.cfg` and set `Windowed = 1` + `BorderlessWindowed = 0`
 
 <br>
 <br>
