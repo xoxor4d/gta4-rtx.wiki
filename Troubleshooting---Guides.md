@@ -148,6 +148,19 @@ Remove any custom launch parameters from GTAIV (check launch arguments in steam)
 4) Find `manual_game_resolution = [ 1920.00, 1080.00 ]` and change it to your desired resolution
 
 <br>
+
+----------------
+
+### Invalid Resource detected
+
+1) Remove all FusionFix files manually
+2) Reinstall the Compatibility Mod together with the FusionFix fork
+
+<img width="541" height="232" alt="image" src="https://github.com/user-attachments/assets/8a3d3ebf-c517-4d88-98d2-029f5b5b7eef" />
+
+
+
+<br>
 <br>
 
 # Known Issues
