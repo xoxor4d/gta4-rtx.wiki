@@ -16,6 +16,7 @@
   * [DirectX Startup Error](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#directx-startup-error)
   * [D3D Errors - Failed to create texture or similar](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#d3d-errors---failed-to-create-texture-or-similar)
   * [Visual C++ Runtime Error](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#visual-c-runtime-error)
+  * [Invalid Resource Detected](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#invalid-resource-detected)
 
 <br>
 
