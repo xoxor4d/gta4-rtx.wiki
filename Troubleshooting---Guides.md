@@ -113,7 +113,7 @@ If you've installed the original FusionFix **after ** installing the Compatibili
 
 ### Wrong Resolution / Hud Scaling incorrect
 Make sure to restart your game after changing the resolution.  
-Use the settings described [here](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting#visual-c-runtime-error) if you still have issues afterwards 
+Use the settings described [here](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#visual-c-runtime-error) if you still have issues afterwards 
 
 <br>
 
