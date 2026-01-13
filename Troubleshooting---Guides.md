@@ -151,6 +151,29 @@ Remove any custom launch parameters from GTAIV (check launch arguments in steam)
 
 ----------------
 
+### RTX Remix Error: Exception on CS thread: DxvkMemoryAllocator
+This likely happens because the game is trying to start with an unsupported resolution.
+Please try the steps above: [Visual C++ Runtime Error](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#visual-c-runtime-error)
+
+If there is no `comp_settings.toml` file after you've tried to start the game at least once, then you are most likely using the R* launcher version of the game, which prevents new files from being created.
+
+- Create a file called `comp_settings.toml` and add the following:
+```
+# Make sure this matches the version of the Compatibility Mod you've downloaded
+CreatedOnCompVersion = "1.1.7"
+
+manual_game_resolution_enabled = true
+manual_game_resolution = [ 1920.00, 1080.00 ]
+```
+
+- Or allow full control of the folder:
+<img width="589" height="797" alt="image" src="https://github.com/user-attachments/assets/14fbbcc8-611d-4481-8946-b41a0863a230" />
+
+
+<br>
+
+----------------
+
 ### Invalid Resource detected
 
 1) Remove all FusionFix files manually
