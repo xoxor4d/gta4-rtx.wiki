@@ -171,6 +171,7 @@ manual_game_resolution = [ 1920.00, 1080.00 ]
 
 
 <br>
+<br>
 
 ----------------
 
@@ -181,6 +182,17 @@ manual_game_resolution = [ 1920.00, 1080.00 ]
 
 <img width="541" height="232" alt="image" src="https://github.com/user-attachments/assets/8a3d3ebf-c517-4d88-98d2-029f5b5b7eef" />
 
+<br>
+<br>
+<br>
+
+----------------
+
+### Phone Crash
+
+Disable the FPS Counter of FusionFix (Options - Game - FPS Counter)
+
+<img width="462" height="24" alt="image" src="https://github.com/user-attachments/assets/c87fc7a3-463d-4462-bb0f-cbeab3a4a19e" />
 
 
 <br>
