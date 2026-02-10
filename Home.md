@@ -18,6 +18,7 @@
   * [Visual C++ Runtime Error](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#visual-c-runtime-error)
   * [RTX Remix Error: Exception on CS-Thread DxvkMemoryAllocator](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#rtx-remix-error-exception-on-cs-thread-dxvkmemoryallocator)
   * [Invalid Resource Detected](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#invalid-resource-detected)
+  * [Phone Crash](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides/_edit#phone-crash)
 
 <br>
 
