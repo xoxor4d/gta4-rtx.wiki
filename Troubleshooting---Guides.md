@@ -112,8 +112,12 @@ If you've installed the original FusionFix **after ** installing the Compatibili
 ----------------
 
 ### Wrong Resolution / Hud Scaling incorrect
-Make sure to restart your game after changing the resolution.  
-Use the settings described [here](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#visual-c-runtime-error) if you still have issues afterwards 
+A) If your game fails to initiate, it might be because the game is choosing a weird resolution.
+  - Open `comp_settings.toml`
+  - Find `manual_game_resolution_enabled = false` and change it to `true`
+  - Find `manual_game_resolution = [ 1920.00, 1080.00 ]` and change it to your desired resolution
+
+B) Incorrect HUD size? -> Make sure to restart your game after changing the resolution. 
 
 <br>
 
