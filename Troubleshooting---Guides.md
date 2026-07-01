@@ -1,11 +1,12 @@
 # General Info / Guides
 - You **need** Grand Theft Auto IV: The Complete Edition (**1.2.0.59**) either from Steam or the R* launcher (some reported that 1.2.0.4x works as well - but it's not actively supported)
 - Other mods can / will cause issues so try a clean install (install the game in a path that is not inside `Program Files`)
+- If you are using the R* version, enabling write protection on the entire game folder can help
 
 <br>
 
 If you create an Issue on GitHub or Discord:
-- Please attach the contents of the external console that spawns when the game starts
+- Please attach `logfile.txt` from the `rtx_comp` folder
 - Please attach the log files from `rtx-remix/logs` to your message
 - Provide as much info as you can (game version, launcher, your install steps, clean game install?, etc.)
 - A screenshot of your game folder (where GTAIV.exe is located) + a screenshot of the `.trex` folder is helpful as well!
@@ -42,7 +43,7 @@ Windowed:
 * Settings you are not supposed to change are forced. 
 
 * **DON'T** go overboard with the sliders.  
-You'll quickly find yourself in a CPU bottleneck if you increase them too much (you'll still be CPU bottlenecked in certain areas, even with lower settings). 
+You'll quickly find yourself in a CPU bottleneck if you increase them too much (you'll still be CPU bottlenecked in certain areas, even with lower settings). Sliders are currently limited to 30/35/30
 
 <img width="706" height="96" alt="image" src="https://github.com/user-attachments/assets/53e61bb4-a5ab-4604-9c83-1aaf8d64bc7b" />
 
@@ -61,6 +62,7 @@ You'll quickly find yourself in a CPU bottleneck if you increase them too much (
 <br>
 
 - **Alpha Settings for Trees**  
+  _This option is almost deprecated because of new tree models that come with the mod (remix replacements)_
   Open the CompMod menu by pressing `F4` and open the `Rendering Related Settings` container under the `Comp Settings` tab.  
   Increasing the `Tree Alpha Cutout Value` value will improve performance but will make leafs look more blocky.
 
@@ -98,8 +100,8 @@ Doing this will assign 2 cores to GTA4 and the rest to Remix. If you want a 50/5
 ----------------
 
 ### Broken Normals - Blocky Shadows / Broken Reflections
-You should not have this issue if you've installed the custom fork of FusionFix.  
-If you've installed the original FusionFix **after ** installing the Compatibility Mod, make sure to copy shader files from one folder to another:
+You should not have this issue if you've installed the custom fork of FusionFix. Please re-run the installer and make sure to install the FF fork.  
+If you don't want to use the Fork, make sure to copy shader files from one folder to another:
 > **copy** all files **from**  _...\GTAIV\update\common\shaders\ _**win32_30_atidx10** 
 > and **paste** them **into** _...\GTAIV\update\common\shaders\ _**win32_30** (overwrite)
 
@@ -131,6 +133,13 @@ Make sure that you use the `d3d9.dll` that comes with the Compatibility Mod!
 
 ----------------
 
+### Blue tint when using FrameGen
+Disable DSR (dynamic super resolution) in your nvidia settings
+
+<br>
+
+----------------
+
 ### DirectX Startup Error
 Install the June 2010 DX9 Runtime: https://www.microsoft.com/en-us/download/details.aspx?id=8109
 
@@ -150,6 +159,14 @@ Remove any custom launch parameters from GTAIV (check launch arguments in steam)
 2) Open `comp_settings.toml` (or `game_settings.toml` on older versions)
 3) Find `manual_game_resolution_enabled = false` and change it to `true`
 4) Find `manual_game_resolution = [ 1920.00, 1080.00 ]` and change it to your desired resolution
+
+<br>
+
+----------------
+
+### Crash because of clipping software running in the background
+Make sure that you disable any clipping software like medal or equivalent that run in the background.  
+These are known to cause crashing issues with rtx-remix.
 
 <br>
 
@@ -191,13 +208,6 @@ manual_game_resolution = [ 1920.00, 1080.00 ]
 <br>
 
 ----------------
-
-### Phone Crash
-
-Disable the FPS Counter of FusionFix (Options - Game - FPS Counter)
-
-<img width="462" height="24" alt="image" src="https://github.com/user-attachments/assets/c87fc7a3-463d-4462-bb0f-cbeab3a4a19e" />
-
 
 <br>
 <br>
