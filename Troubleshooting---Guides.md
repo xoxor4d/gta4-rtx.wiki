@@ -1,7 +1,7 @@
 # General Info / Guides
 - You **need** Grand Theft Auto IV: The Complete Edition (**1.2.0.59**) either from Steam or the R* launcher (some reported that 1.2.0.4x works as well - but it's not actively supported)
 - Other mods can / will cause issues so try a clean install (install the game in a path that is not inside `Program Files`)
-- If you are using the R* version, enabling write protection on the entire game folder can help
+- If you are using the R* version, enabling write protection on the entire game folder can help (see https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#rtx-remix-error-exception-on-cs-thread-dxvkmemoryallocator)
 
 <br>
 
