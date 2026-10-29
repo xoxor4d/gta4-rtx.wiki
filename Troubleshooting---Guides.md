@@ -33,57 +33,87 @@ Windowed:
 - Open the `commandline.txt` in the main game folder and add `-windowed`
 - _[opt.]_ FusionFix: edit `GTAIV.EFLC.FusionFix.cfg` and set `Windowed = 1` + `BorderlessWindowed = 0`
 
+
 <br>
 <br>
 
 ## Game Graphic Settings
 
-* Set Texture Quality to `High` - you'll notice some issues otherwise. Restart the game after you've changed this setting.
+- Make sure that Texture Quality is set to `High`. Restart the game after you've changed this setting.
+- Settings you are not supposed to change are forced. 
 
-* Settings you are not supposed to change are forced. 
+- **DON'T** go overboard with the sliders. Drawing lots of meshes still has some slight overhead.  
+  - Suggested slider values: 50/55/45  
+  - Sliders are currently limited to 60/65/60 - if you want to unlock them, go to the WIP tab - Settings:
 
-* **DON'T** go overboard with the sliders.  
-You'll quickly find yourself in a CPU bottleneck if you increase them too much (you'll still be CPU bottlenecked in certain areas, even with lower settings). Sliders are currently limited to 30/35/30
-
-<img width="706" height="96" alt="image" src="https://github.com/user-attachments/assets/53e61bb4-a5ab-4604-9c83-1aaf8d64bc7b" />
+<img width="956" height="140" alt="image" src="https://github.com/user-attachments/assets/bb64fbd4-b545-4334-a6e5-65ed041cbf96" />
 
 <br>
 <br>
+<br>
 
-## Adjusting Pathtracing Quality/Performance
+## Performance / Quality Tipps
 
-- **Lower Pathtracing settings**  
+- **Using Quality Presets**  
   Open the Remix menu by pressing `Alt + X` and use `Graphics Settings Menu` at the top.  
   Switch to the `Graphics` tab and adjust the `Graphics Preset` dropdown to adjust various quality settings
 
 <img width="1009" height="392" alt="image" src="https://github.com/user-attachments/assets/1077529f-a62c-4e47-a531-9800802606d9" />
 
+
+***
+
+<br>
+
+_The next settings can be found in the Developer Settings Menu:_
+
+- **Sparse Rendering** (Rendering tab)
+  Can be used to adjust the sampling rate. Improves performance but decreases graphics quality.
+<img width="492" height="140" alt="Screenshot 2026-10-29 173319" src="https://github.com/user-attachments/assets/e09e64dc-1bcd-469c-8c7e-44053d029c4c" />
+
 <br>
 <br>
 
-- **Alpha Settings for Trees**  
-  _This option is almost deprecated because of new tree models that come with the mod (remix replacements)_
-  Open the CompMod menu by pressing `F4` and open the `Rendering Related Settings` container under the `Comp Settings` tab.  
-  Increasing the `Tree Alpha Cutout Value` value will improve performance but will make leafs look more blocky.
+- **SHARC**  (Rendering tab - Lighting - Indirect Illumination)  
+  Alternative to Nvidia's NRC (Neural Radiance Cache). Slightly improves performance while looking almost identical.
+<img width="497" height="390" alt="Screenshot 2026-10-29 173336" src="https://github.com/user-attachments/assets/7cfc578c-7847-406a-be3a-0beed3acf41d" />
 
-<img width="649" height="115" alt="image" src="https://github.com/user-attachments/assets/142c8b09-d65b-49f9-8fa9-1dd30efb2dd4" />
+***
 
+<br>
+
+_The next settings can be found in F4 menu of the Compatibility Mod:_
+
+- **Water Quality** (WIP tab)  
+  Water quality can be quickly adjusted via presets. Settings are automatically saved to `comp_settings.toml`
+<img width="960" height="254" alt="image" src="https://github.com/user-attachments/assets/ac981642-1624-4fcb-95fb-ce0393a2cb38" />
 
 <br>
 <br>
+<br>
 
-- **Anti Culling**  
-  Reducing anti culling distances can also improve performance a lot but you'll notice shadows popping in and out of existence if you reduce the distances too much
+- **Global Wetness Quality**  (WIP tab)  
+  Adjust Wetness Quality via Presets. Settings are automatically saved to `comp_settings.toml`
+
+<img width="959" height="203" alt="image" src="https://github.com/user-attachments/assets/8ebf5413-40f3-4d67-bca1-acb2f472ba0b" />
+
+<br>
+<br>
+<br>
+
+- **Anti Culling** (WIP tab or Rendering tab - Culling Settings)  
+  Reducing anti culling distances can also improve performance a lot.  
+  Decreasing them too much can result in shadows popping in and out of existence.
 
 <img width="673" height="698" alt="image" src="https://github.com/user-attachments/assets/d0578277-5e4f-4e0f-adac-9e787be554ff" />
 
 <br>
 <br>
+  
+  If you experience shadow pop-in and have some performance headroom, you can try enabling this setting in the WIP tab:
+  
+<img width="500" height="461" alt="image" src="https://github.com/user-attachments/assets/3d8696d5-429c-46af-ac63-a9a05734d8b7" />
 
-- **Global Wetness System**  
-  Disabling Wetness Variation, Puddle Layer or Raindrops might help improve performance on your system
-
-<img width="672" height="888" alt="image" src="https://github.com/user-attachments/assets/99f9b001-7d5a-478a-a770-aa806f74d385" />
   
 <br>
 <br>
