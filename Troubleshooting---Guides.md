@@ -75,7 +75,7 @@ Can be found within the Remix Developer Menu (Alt+X) inside the Rendering tab - 
 <br>
 <br>
 
-## Tonemapping / HDR:  
+### Tonemapping / HDR 
 PsychoV17_Beta` (default) and Alt (HDR10) can be used if you want to experience the game in HDR:
 
 <img width="489" height="920" alt="Screenshot 2026-10-29 173433" src="https://github.com/user-attachments/assets/8ebe1f03-6664-46cd-8423-76eb050c3805" />
