@@ -54,36 +54,6 @@ Windowed:
 <br>
 <br>
 
-# Post Processing
-
-## Timecyle Post Processing
-The mod slightly adjusts some post processing values based on the game's current timecycle.  
-You can enable/disable or adjust the strength within the F4 menu under __Timecycle Related Settings - Post (tab)__:
-
-<img width="716" height="877" alt="image" src="https://github.com/user-attachments/assets/7b1a4b92-806e-4c1b-badc-c1539d93ba93" />
-
-<br>
-<br>
-
-## Remix Post Processing and HDR
-
-### Auto Exposure and other post processing effects 
-Can be found within the Remix Developer Menu (Alt+X) inside the Rendering tab - Post-Processing:
-
-<img width="489" height="942" alt="Screenshot 2026-10-29 173407" src="https://github.com/user-attachments/assets/c767739d-4581-4800-b37d-fc0ab32ecea0" />
-
-<br>
-<br>
-
-### Tonemapping / HDR 
-PsychoV17_Beta` (default) and Alt (HDR10) can be used if you want to experience the game in HDR:
-
-<img width="489" height="920" alt="Screenshot 2026-10-29 173433" src="https://github.com/user-attachments/assets/8ebe1f03-6664-46cd-8423-76eb050c3805" />
-
-<br>
-<br>
-<br>
-
 # Performance / Quality Tipps
 
 ### **Using Quality Presets**  
@@ -91,7 +61,6 @@ PsychoV17_Beta` (default) and Alt (HDR10) can be used if you want to experience 
   Switch to the `Graphics` tab and adjust the `Graphics Preset` dropdown to adjust various quality settings
 
 <img width="1009" height="392" alt="image" src="https://github.com/user-attachments/assets/1077529f-a62c-4e47-a531-9800802606d9" />
-
 
 ***
 
@@ -150,10 +119,84 @@ _The next settings can be found in F4 menu of the Compatibility Mod:_
   
 <img width="500" height="461" alt="image" src="https://github.com/user-attachments/assets/3d8696d5-429c-46af-ac63-a9a05734d8b7" />
 
-  
 <br>
 <br>
 <br>
+
+# Post Processing
+
+## Timecyle Post Processing
+The mod slightly adjusts some post processing values based on the game's current timecycle.  
+You can enable/disable or adjust the strength within the F4 menu under __Timecycle Related Settings - Post (tab)__:
+
+<img width="716" height="877" alt="image" src="https://github.com/user-attachments/assets/7b1a4b92-806e-4c1b-badc-c1539d93ba93" />
+
+<br>
+<br>
+
+## Remix Post Processing and HDR
+
+### Auto Exposure and other post processing effects 
+Can be found within the Remix Developer Menu (Alt+X) inside the Rendering tab - Post-Processing:
+
+<img width="489" height="942" alt="Screenshot 2026-10-29 173407" src="https://github.com/user-attachments/assets/c767739d-4581-4800-b37d-fc0ab32ecea0" />
+
+<br>
+<br>
+
+### Tonemapping / HDR 
+`PsychoV17_Beta` (default) and `Alt (HDR10)` can be used if you want to experience the game in HDR:
+
+<img width="489" height="920" alt="Screenshot 2026-10-29 173433" src="https://github.com/user-attachments/assets/8ebe1f03-6664-46cd-8423-76eb050c3805" />
+
+<br>
+<br>
+
+### DLSS5 / Neural Rendering
+Neural Rendering can be enabled within the Remix Developer (Advanced) Menu (Alt+X)  
+inside the Rendering tab under DLSS 3D-Guided Neural Generation:
+
+<img width="493" height="971" alt="Screenshot 2026-10-29 173306" src="https://github.com/user-attachments/assets/7fadb55d-18d4-4eed-9ae1-ef591661ea37" />
+
+<br>
+<br>
+<br>
+
+# Weather / Sky Tweaking
+The mod ships a custom Remix Runtime that is based on (the great work) from [RemixPlus](https://github.com/RemixProjGroup/dxvk-remix).  
+RemixPlus ships a physically based atmospheric system with volumetric clouds and a weather system that this mod makes heavy use of.  
+
+Weather presets are stored in `.conf` files in `GTA4\rtx_comp\weather_presets\`.  
+No worries, these can be adjusted and exported from the game. To tweak a specific weather:
+
+1. Open the F4 menu and go to: `Dev tab - Debug Section - Timecycle related ...`
+
+2. Choose the weather you want to tweak and hit the corresponding button
+
+3. Make sure to also hit `Apply` next to the `absolute blend` slider to set the weather blender to 100% (think of it as a keyframe system)
+
+<img width="926" height="342" alt="image" src="https://github.com/user-attachments/assets/b1ef2a8b-357f-40c3-a6e6-54347d33022b" />
+
+<br>
+<br>
+
+4. Close the F4 menu and open the Alt+X remix menu.  
+  Go to: `Game Setup (tab) - Step 2 (tab) - Sky - Weather (tab)` and use the `Open Preset Editor` button:
+
+<img width="478" height="812" alt="image" src="https://github.com/user-attachments/assets/1b00f048-14cb-4d23-832a-1641e6613fea" />
+
+<br>
+<br>
+
+5. Use the `Use Active` button to choose the currently active weather preset and tweak settings to your heart content.  
+To export your settings, use the `Copy as user.conf lines` button and paste everything into the  
+corresponding weather-preset `.conf` mentioned at the start of this section.
+
+<img width="594" height="288" alt="image" src="https://github.com/user-attachments/assets/9f8153bc-6af4-4106-9a0e-28c603168c3c" />
+
+<br>
+<br>
+<br> 
 
 # Troubleshooting 
 
