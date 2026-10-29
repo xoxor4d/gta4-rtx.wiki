@@ -52,9 +52,9 @@ Windowed:
 <br>
 <br>
 
-## Performance / Quality Tipps
+# Performance / Quality Tipps
 
-- **Using Quality Presets**  
+### **Using Quality Presets**  
   Open the Remix menu by pressing `Alt + X` and use `Graphics Settings Menu` at the top.  
   Switch to the `Graphics` tab and adjust the `Graphics Preset` dropdown to adjust various quality settings
 
