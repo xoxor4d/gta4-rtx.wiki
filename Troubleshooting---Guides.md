@@ -1,7 +1,7 @@
 # General Info / Guides
-- You **need** Grand Theft Auto IV: The Complete Edition (**1.2.0.59**) either from Steam or the R* launcher (some reported that 1.2.0.4x works as well - but it's not actively supported)
+- You **need** Grand Theft Auto IV: The Complete Edition (**1.2.0.59**) either from Steam or the R* launcher  
+  (some reported that 1.2.0.4x works as well - but it's not actively supported)
 - Other mods can / will cause issues so try a clean install (install the game in a path that is not inside `Program Files`)
-- If you are using the R* version, enabling write protection on the entire game folder can help (see https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#rtx-remix-error-exception-on-cs-thread-dxvkmemoryallocator)
 
 <br>
 
@@ -16,6 +16,10 @@ If you create an Issue on GitHub or Discord:
 ## Using RTX Remix
 YouTube Tutorial Series: https://www.youtube.com/playlist?list=PL4w6jm6S2lzvgJ97T1_VbLGBR_l6zzOUm  
 Written Documentation: https://docs.omniverse.nvidia.com/kit/docs/rtx_remix/latest/docs/gettingstarted/learning-toolkitsetup.html
+
+<br>
+
+***
 
 <br>
 
@@ -47,6 +51,33 @@ Windowed:
   - Sliders are currently limited to 60/65/60 - if you want to unlock them, go to the WIP tab - Settings:
 
 <img width="956" height="140" alt="image" src="https://github.com/user-attachments/assets/bb64fbd4-b545-4334-a6e5-65ed041cbf96" />
+
+<br>
+<br>
+
+## Timecyle Post Processing
+The mod slightly adjusts some post processing values based on the game's current timecycle.  
+You can enable/disable or adjust the strength within the F4 menu under __Timecycle Related Settings - Post (tab)__:
+
+<img width="716" height="877" alt="image" src="https://github.com/user-attachments/assets/7b1a4b92-806e-4c1b-badc-c1539d93ba93" />
+
+<br>
+<br>
+
+## Remix Post Processing and HDR
+
+### Auto Exposure and other post processing effects 
+Can be found within the Remix Developer Menu (Alt+X) inside the Rendering tab - Post-Processing:
+
+<img width="489" height="942" alt="Screenshot 2026-10-29 173407" src="https://github.com/user-attachments/assets/c767739d-4581-4800-b37d-fc0ab32ecea0" />
+
+<br>
+<br>
+
+## Tonemapping / HDR:  
+PsychoV17_Beta` (default) and Alt (HDR10) can be used if you want to experience the game in HDR:
+
+<img width="489" height="920" alt="Screenshot 2026-10-29 173433" src="https://github.com/user-attachments/assets/8ebe1f03-6664-46cd-8423-76eb050c3805" />
 
 <br>
 <br>
