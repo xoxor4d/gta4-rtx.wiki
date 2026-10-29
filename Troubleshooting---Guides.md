@@ -37,7 +37,6 @@ Windowed:
 - Open the `commandline.txt` in the main game folder and add `-windowed`
 - _[opt.]_ FusionFix: edit `GTAIV.EFLC.FusionFix.cfg` and set `Windowed = 1` + `BorderlessWindowed = 0`
 
-
 <br>
 <br>
 
@@ -54,6 +53,8 @@ Windowed:
 
 <br>
 <br>
+
+# Post Processing
 
 ## Timecyle Post Processing
 The mod slightly adjusts some post processing values based on the game's current timecycle.  
