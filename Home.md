@@ -4,28 +4,31 @@
   * [Using RTX Remix](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#using-rtx-remix)
   * [Windowed / Fullscreen](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#windowed--fullscreen)
   * [Game Graphic Settings](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#game-graphic-settings)
-  * [Adjusting Pathtracing Quality / Performance Tweaks](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#adjusting-pathtracing-qualityperformance)
+
+* **[Performance / Quality Tipps](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#performance--quality-tipps)**
+
+* **[Post Processing](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#post-processing)**
+
+* **[Weather / Sky Tweaking](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#weather--sky-tweaking)**
+
+
 
 <br>
 
 * **[Troubleshooting](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#troubleshooting)**
   * [Stuttering](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#stuttering)
-  * [Broken Normals - Blocky Shadows / Broken Reflections](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#broken-normals---blocky-shadows--broken-reflections)
-  * [Wrong Resolution / Hud Scaling incorrect](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#wrong-resolution--hud-scaling-incorrect)
+  * [Input Lag](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#input-lag)
+  * [Instability](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#instability)
+  * [Game does not Launch / Crash / Visual C++ Runtime Error](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#rtx-remix-error-exception-on-cs-thread-dxvkmemoryallocator)
   * [Black Screen / Not Rendering](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#black-screen--not-rendering)
   * [Blue Tint FrameGen](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#blue-tint-when-using-framegen)
   * [DirectX Startup Error](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#directx-startup-error)
   * [D3D Errors - Failed to create texture or similar](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#d3d-errors---failed-to-create-texture-or-similar)
-  * [Visual C++ Runtime Error](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#visual-c-runtime-error)
-  * [Clipping Software Crash](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#crash-because-of-clipping-software-running-in-the-background)
-  * [RTX Remix Error: Exception on CS-Thread DxvkMemoryAllocator](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#rtx-remix-error-exception-on-cs-thread-dxvkmemoryallocator)
   * [Invalid Resource Detected](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#invalid-resource-detected)
 
 <br>
 
 * **[Known Issues](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#known-issues)**
-  * [Artifacts on Tires](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#artifacts-on-tires)
-  * [Vehicle Glass](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#vehicle-glass)
 
 <br>
 
@@ -43,7 +46,7 @@ A few settings are only accessible via this file, as they are needed on game ini
 <br>
 
 > [!NOTE]
-> Settings will be reset when you install/use a new version of the CompMod for the first time.
+> Some settings might get reset when you install / use a new version of the CompMod for the first time.
 
 
 <br>
@@ -63,7 +66,7 @@ A few settings are only accessible via this file, as they are needed on game ini
 -----
 
 ### Remix Runtime Changes and differences in Usage
-Current branch: https://github.com/xoxor4d/dxvk-remix/tree/game/gta4_rebase6
+Current branch: https://github.com/xoxor4d/dxvk-remix/tree/game/gta4
 
 Some fixes and features currently require remix runtime changes.
 - The streaming system of the game is reusing existing "texture slots" but remix expects a texture to always stay the same after creation. Thus, the wrong textures can start to appear on the wrong objects and assigning textures to categories becomes useless (eg. a UI texture can become a world surface  texture). This was fixed by constantly recalculating the texture hashes.
@@ -80,6 +83,8 @@ Some fixes and features currently require remix runtime changes.
 - Global, dynamic wetness with puddles and rain splashes / rain droplets
 
 - Usage of world positions as UVs instead of surface UVs to allow normalmaps on water surfaces (water has 0 0 UVs because the game normally uses world positions) 
+
+- Many many more .. cba to keep this up to date
 
 
 <br>
