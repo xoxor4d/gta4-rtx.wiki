@@ -17,8 +17,6 @@ If you create an Issue on GitHub or Discord:
 YouTube Tutorial Series: https://www.youtube.com/playlist?list=PL4w6jm6S2lzvgJ97T1_VbLGBR_l6zzOUm  
 Written Documentation: https://docs.omniverse.nvidia.com/kit/docs/rtx_remix/latest/docs/gettingstarted/learning-toolkitsetup.html
 
-<br>
-
 ***
 
 <br>
@@ -36,6 +34,14 @@ Windowed Borderless (FusionFix only):
 Windowed:
 - Open the `commandline.txt` in the main game folder and add `-windowed`
 - _[opt.]_ FusionFix: edit `GTAIV.EFLC.FusionFix.cfg` and set `Windowed = 1` + `BorderlessWindowed = 0`
+
+<br>
+<br>
+
+## Suggestion: 60 FPS Target
+I'd suggest limiting your framerate to 60FPS (without FG). Adjust your graphics, game quality and anti-culling settings  
+so you hit this target in a multitude of scenarios. If you can not achieve a near steady 60FPS, try with a 50FPS cap instead.  
+Only then use framegen to hit your monitors refresh rate.
 
 <br>
 <br>
