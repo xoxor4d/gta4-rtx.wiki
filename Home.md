@@ -4,6 +4,8 @@
   * [Using RTX Remix](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#using-rtx-remix)
   * [Windowed / Fullscreen](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#windowed--fullscreen)
   * [Game Graphic Settings](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#game-graphic-settings)
+  * [60 FPS Cap Suggestion](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#suggestion-60-fps-target)
+
 
 * **[Performance / Quality Tipps](https://github.com/xoxor4d/gta4-rtx/wiki/Troubleshooting---Guides#performance--quality-tipps)**
 
