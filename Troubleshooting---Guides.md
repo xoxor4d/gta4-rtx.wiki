@@ -74,6 +74,19 @@ Only then use framegen to hit your monitors refresh rate.
 
 _The next settings can be found in the Developer Settings Menu:_
 
+<br>
+
+### **Sky/Sun Haze** (Game Setup tab -> Parameter Tuning tab -> Sky -> Haze tab)  
+The current version of the mod (1.7.1 as of writing) ships rather heavy haze settings that can drastically impact performance.  
+Expand the Quality & scattering limits section and reduce the _**Resolution **_ to `164` (or even further to 128) and _**Depth Slices**_ down to `16` (more important).  
+
+<img width="1828" alt="Screenshot 2026-10-31 220039" src="https://github.com/user-attachments/assets/84833d12-d6b9-451c-a821-067cf0fb99c0" />
+
+<br>
+<br>
+<br>
+
+
 ### **Sparse Rendering** (Rendering tab)  
 Can be used to adjust the sampling rate. Improves performance but decreases graphics quality.  
 
