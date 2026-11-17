@@ -179,6 +179,16 @@ inside the Rendering tab under DLSS 3D-Guided Neural Generation:
 
 <br>
 <br>
+
+Or inside the User menu:  
+<img width="634" height="723" alt="image" src="https://github.com/user-attachments/assets/51b9582f-46b1-444e-9ac2-b0cc9afa78ef" />
+
+<br>
+
+> [!TIP]
+> If you prefer the first generation DLSS5 Model, use `Network Preset 1`
+
+<br>
 <br>
 
 # Weather / Sky Tweaking
@@ -220,7 +230,11 @@ corresponding weather-preset `.conf` mentioned at the start of this section.
 # Troubleshooting 
 
 ### Stuttering
-- Launching the game with the included `_LaunchWithProcessorAffinity_2Cores_GTA4.bat` or `_LaunchWithProcessorAffinity_4Cores_GTA4.bat` can help.  
+
+- You can try enabling the `Unpin Main Thread from Processor 0` setting in the F4 menu under _Other_:
+<img width="804" height="369" alt="image" src="https://github.com/user-attachments/assets/a5cd562e-1d2a-4911-8df2-ec73060eddd7" />
+
+- Launching the game with the included `_LaunchWithProcessorAffinity_2Cores_GTA4.bat` or `_LaunchWithProcessorAffinity_4Cores_GTA4.bat` can help.   
 Both files set the CPU affinity in a way that GTAIV and Remix do not share cores. 
 
 <br>
